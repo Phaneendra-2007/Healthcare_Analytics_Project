@@ -1,0 +1,61 @@
+STUDENT PERFORMANCE ANALYSIS USING R
+
+ABSTRACT
+
+This project analyzes student academic performance using R programming. The objective is to identify performance trends, subject-wise strengths, and overall academic insights through data analysis and visualization.
+
+INTRODUCTION
+
+Student performance analysis helps educational institutions understand academic outcomes and identify areas for improvement. Using R programming, student data can be processed, visualized, and analyzed effectively.
+
+OBJECTIVES
+
+• Understand dataset structure
+
+• Perform data cleaning
+
+• Apply basic R functions
+
+• Generate useful academic insights
+
+DATASET DESCRIPTION
+
+The dataset contains:
+
+• Student ID
+
+• Mathematics Marks
+
+• Science Marks
+
+• English Marks
+
+METHODOLOGY
+
+1. Data Collection
+
+2. Data Cleaning
+
+3. Average Marks Calculation
+
+4. Statistical Analysis
+
+5. Data Visualization
+
+6. Insight Generation
+
+RESULTS
+
+The analysis calculated average marks for all students and compared performance across different subjects. Visualizations highlighted overall trends and subject-wise strengths.
+
+INSIGHTS
+
+• Science had the highest average score.
+
+• Some students consistently performed well across all subjects.
+
+• Average performance trends were identified successfully.
+
+CONCLUSION
+
+The project successfully demonstrated the use of R for educational data analysis. Visualizations and statistical summaries helped generate meaningful insights regarding student performance.
